@@ -1,0 +1,4 @@
+name,kernel_version,nfsd_running,nfs_versions,port_reachable,distro_fix
+nfs-gateway-01,6.1.150,true,4.0;4.1;4.2,untrusted,unknown
+nfs-gateway-02,6.6.100,true,4.2,untrusted,false
+media-nfs-01,5.15.200,true,4.1,untrusted,unknown
