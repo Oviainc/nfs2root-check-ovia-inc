@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This repository carries the NFS2ROOT checker, built by OVIA from the CVE watch: a local, offline checker for CVE-2026-99362, the pre-authentication heap out-of-bounds write in the Linux kernel NFS server, scored 9.8. Three modes cover the estate, a local read, single-instance flags, and an operator-supplied inventory, and nothing supplied to the checker leaves the machine.
 
