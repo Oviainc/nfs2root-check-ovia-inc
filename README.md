@@ -1,5 +1,24 @@
 # NFS2ROOT Check, an OVIA original
 
+Check Linux NFS servers against CVE-2026-99362 (NFS2ROOT), the pre-authentication heap overflow in the kernel nfsd, scored 9.8.
+
+Sample output, inventory mode on the bundled exposed sample (first host, trimmed):
+
+```text
+Host: nfs-gateway-01
+CVE: CVE-2026-99362 (NFS2ROOT, nfsd pre-auth root)
+Kernel checked: 6.1.150
+Kernel base: 6.1.150 | Version class: affected
+Branch fixed version: 6.1.193
+nfsd running: true
+NFS versions enabled: 4.0, 4.1, 4.2
+TCP 2049 reachability: untrusted
+Distro fix asserted: unknown
+VERDICT: EXPOSED
+```
+
+Run it: `python3 nfs2root_check.py --inventory samples/exposed-inventory.json`
+
 ## OVIA Inc Studio Lab
 
 OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
