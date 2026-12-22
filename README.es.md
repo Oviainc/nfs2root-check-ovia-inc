@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo ello gestionado de principio a fin.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquiera, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo ello gestionado de principio a fin.
 
 Este repositorio contiene el verificador NFS2ROOT, construido por OVIA a partir de la vigilancia de CVE: un verificador local y sin conexión para CVE-2026-99362, la escritura fuera de límites en el montón previa a la autenticación en el servidor NFS del kernel de Linux, con una puntuación de 9.8. Tres modos cubren el parque, una lectura local, indicadores de instancia única y un inventario suministrado por el operador, y nada de lo suministrado al verificador sale de la máquina.
 
