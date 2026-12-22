@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tout le monde, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite la technologie pour tout le monde, dans tout domaine : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 Ce dépôt contient le vérificateur NFS2ROOT, construit par OVIA à partir de la veille CVE : un vérificateur local et hors ligne pour CVE-2026-99362, l'écriture hors limites dans le tas, pré-authentification, dans le serveur NFS du noyau Linux, notée 9.8. Trois modes couvrent le parc, une lecture locale, des options d'instance unique, et un inventaire fourni par l'opérateur, et rien de ce qui est fourni au vérificateur ne quitte la machine.
 
